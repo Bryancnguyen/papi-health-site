@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papi Health</title>
+<meta name="description" content="Papi Health is a private health dashboard for one family. It reads each person's own Fitbit data from Google Health and shows it on their home computer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg></span><div><h1>Papi Health</h1><p class="tag">A private health dashboard for one family</p></div></header>
+
+<section>
+<h2>What Papi Health is</h2>
+<p>Papi Health is a personal, non-commercial app built for one household. It runs on the family's own home computer and can only be opened by family members on their private home network. It is not a public service, and there are no accounts for anyone outside the family.</p>
+</section>
+
+<section>
+<h2>What it does</h2>
+<ul>
+<li>Lets each family member connect their own Google account, the one their Fitbit uses, through Google's sign-in.</li>
+<li>Reads that person's own Fitbit data from the Google Health API, such as activity and fitness, health metrics and measurements, and sleep.</li>
+<li>Shows each person their own dashboards of steps, workouts, heart and recovery readings, and sleep.</li>
+<li>Writes short daily summaries of that person's own data.</li>
+</ul>
+</section>
+
+<section>
+<h2>Why it asks for Google Health data</h2>
+<p>Papi Health asks for read-only access to Google Health data for one reason: to show each person their own Fitbit data in their own dashboard and summaries. It asks only for these read-only permissions:</p>
+<ul>
+<li><code>googlehealth.activity_and_fitness.readonly</code></li>
+<li><code>googlehealth.health_metrics_and_measurements.readonly</code></li>
+<li><code>googlehealth.sleep.readonly</code></li>
+</ul>
+<p>It cannot change or delete anything in Google Health. Each person chooses whether to connect, and can disconnect at any time.</p>
+</section>
+
+<section>
+<h2>Privacy</h2>
+<p>Data is stored encrypted on the family's own home computers, is never sold, and is never shared with advertisers or anyone outside the family. Details are in the <a href="privacy/">Papi Health privacy policy</a>.</p>
+</section>
+
+<footer>
+<p>Papi Health is an independent personal project. It is not affiliated with, endorsed by, or sponsored by Google, Fitbit, or any other company. Google and Fitbit are trademarks of Google LLC.</p>
+<p><a href="privacy/">Privacy policy</a></p>
+</footer>
+</main>
+</body>
+</html>
